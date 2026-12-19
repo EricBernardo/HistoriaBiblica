@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Episódio 1 — A Arca de Noé | Histórias Bíblicas Animadas</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="stage-wrapper">
+    <div class="stage" id="stage">
+      <canvas id="scene-canvas" width="1280" height="720"></canvas>
+
+      <div class="caption-box" id="caption-box" aria-live="polite">
+        <div class="caption-speaker" id="caption-speaker"></div>
+        <div class="caption-text" id="caption-text"></div>
+      </div>
+
+      <div class="scene-label" id="scene-label"></div>
+
+      <button class="start-overlay" id="start-overlay">
+        <span class="start-title">Episódio 1: A Arca de Noé</span>
+        <span class="start-sub">▶ Clique para começar (ativa som e narração)</span>
+      </button>
+    </div>
+
+    <section class="controls" id="controls">
+      <button id="btn-playpause" title="Pausar/Retomar">⏸</button>
+      <button id="btn-restart" title="Reiniciar episódio">⟲ Reiniciar</button>
+      <button id="btn-prev" title="Cena anterior">⏮ Cena</button>
+      <button id="btn-next" title="Próxima cena">Cena ⏭</button>
+
+      <label class="toggle">
+        <input type="checkbox" id="chk-captions" checked />
+        Legendas
+      </label>
+
+      <label class="toggle">
+        <input type="checkbox" id="chk-voice" checked />
+        Narração (voz)
+      </label>
+
+      <label class="volume">
+        🔊
+        <input type="range" id="vol-music" min="0" max="100" value="35" title="Volume da música" />
+      </label>
+
+      <span class="progress" id="progress-label">Cena 0 / 6</span>
+    </section>
+
+    <p class="hint">
+      Dica para gravação: clique em "Clique para começar", deixe a tela em
+      <strong>1280×720</strong> e use seu gravador de tela preferido. O áudio (música, efeitos e voz)
+      sai pelo alto-falante do navegador, então grave com "áudio do sistema" ativado.
+    </p>
+  </main>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
